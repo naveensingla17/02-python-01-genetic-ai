@@ -16,3 +16,5 @@ while (<stop_condition>):
 
 2. for loop - 
 list(range (start, end)) # List stores multiple values
+
+Note: both while and for needs end mandatory 
